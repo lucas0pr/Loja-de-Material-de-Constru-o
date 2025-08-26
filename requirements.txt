@@ -1,0 +1,9 @@
+# Este projeto utiliza apenas bibliotecas padrão do Python
+# Nenhuma instalação adicional é necessária
+# Python 3.6+ é requerido
+
+# Bibliotecas padrão utilizadas:
+# - os: Para limpeza de tela e operações de sistema
+# - sys: Para manipulação do sistema e saída do programa
+# - typing: Para type hints e melhor clareza do código
+# - datetime: Para manipulação de datas e horários
