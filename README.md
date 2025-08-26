@@ -209,13 +209,6 @@ Todos os requisitos obrigatórios foram implementados:
    - Mensagens claras e objetivas
    - Comentários explicativos
 
-##  Contribuições
-
-Este projeto foi desenvolvido como parte de um exercício acadêmico. Sinta-se à vontade para usar, modificar e adaptar o código conforme suas necessidades.
-
-##  Licença
-
-Este projeto está sob licença MIT. Veja o arquivo LICENSE para mais detalhes.
 
 ##  Suporte
 
